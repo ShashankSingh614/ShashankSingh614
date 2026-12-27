@@ -29,18 +29,6 @@
 - **Frontend**: HTML, CSS, JavaScript, Streamlit
 - **Design & Graphics**: Photoshop, Corel Draw, After Effects, Figma, Adobe XD
 
----
-
-### 🌐 Connect with Me
-<p align="left">
-  <a href="https://linkedin.com/in/shashank-singh-230911249" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://instagram.com/__singhshashank" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-  <a href="https://discord.gg/godkiller9194" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40" /></a>
-  <a href="https://dev.to/https://devfolio.co/@godkiller596" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="Devfolio" height="30" width="40" /></a>
-</p>
-
----
-
 ### 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShashankSingh614&theme=vision-friendly-dark&show_icons=true&hide_border=true&layout=compact" alt="Top Languages" />
